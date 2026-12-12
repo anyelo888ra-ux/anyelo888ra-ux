@@ -1,8 +1,8 @@
 const username = process.env.GITHUB_USERNAME || "anyelo888ra-ux";
-const token = process.env.GITHUB_TOKEN || process.env.GITHUB_ACTOR_TOKEN;
+const token = process.env.PROFILE_STATS_TOKEN;
 
 if (!token) {
-  throw new Error("Missing GitHub token. Add PROFILE_STATS_TOKEN in Settings > Secrets and variables > Actions.");
+  throw new Error("Missing GitHub token. Add a fine-grained token as PROFILE_STATS_TOKEN in Settings > Secrets and variables > Actions. It must have access to your repositories and Metadata read permission.");
 }
 
 const headers = {
