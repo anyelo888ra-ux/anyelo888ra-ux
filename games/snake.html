@@ -12,7 +12,7 @@
 <button class="btn" id="start">Start game</button></main>
 <script>
 const canvas=document.querySelector('#game'),ctx=canvas.getContext('2d'),scoreEl=document.querySelector('#score'),btn=document.querySelector('#start'),size=20,cells=20;
-let snake,dir,next,food,score,timer,playing=false;
+let snake=[{x:8,y:10},{x:7,y:10},{x:6,y:10}],dir={x:1,y:0},next=dir,food={x:14,y:10},score=0,timer,playing=false;
 function placeFood(){do{food={x:Math.floor(Math.random()*cells),y:Math.floor(Math.random()*cells)}}while(snake.some(p=>p.x===food.x&&p.y===food.y));}
 function reset(){snake=[{x:8,y:10},{x:7,y:10},{x:6,y:10}];dir={x:1,y:0};next=dir;score=0;scoreEl.textContent='Score: 0';placeFood();playing=true;btn.textContent='Restart';clearInterval(timer);timer=setInterval(tick,115);draw();}
 function setDir(d){if(d.x!==-dir.x||d.y!==-dir.y)next=d;}
