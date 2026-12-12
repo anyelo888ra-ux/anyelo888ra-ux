@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b35">
+<title>Snake — Profile Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at top,#1b3860,#090d19 65%);color:#eef6ff;font:16px system-ui,sans-serif;padding:20px}.wrap{width:min(94vw,460px);text-align:center}.top{display:flex;justify-content:space-between;margin-bottom:12px}.top a{color:#80ddff;text-decoration:none}canvas{width:100%;height:auto;background:#0c1728;border:2px solid #4bbbe4;border-radius:16px;box-shadow:0 18px 55px #0008;image-rendering:pixelated;touch-action:none}.hint{color:#b8c9df;font-size:14px}.btn{border:0;border-radius:999px;padding:11px 20px;background:#12a6d8;color:#03111c;font-weight:800;cursor:pointer}.pad{display:grid;grid-template-columns:repeat(3,48px);gap:6px;justify-content:center;margin:14px}.pad button{height:42px;border:1px solid #37617e;border-radius:10px;background:#172b43;color:white;font-size:20px}
+</style></head>
+<body><main class="wrap"><div class="top"><a href="../README.md">← Profile</a><strong id="score">Score: 0</strong></div><h1>🐍 Snake</h1>
+<canvas id="game" width="400" height="400" aria-label="Snake game"></canvas><p class="hint">Use arrow keys / WASD or the buttons. Eat the food and don't hit the walls!</p>
+<div class="pad"><span></span><button data-dir="up">↑</button><span></span><button data-dir="left">←</button><button data-dir="down">↓</button><button data-dir="right">→</button></div>
+<button class="btn" id="start">Start game</button></main>
+<script>
+const canvas=document.querySelector('#game'),ctx=canvas.getContext('2d'),scoreEl=document.querySelector('#score'),btn=document.querySelector('#start'),size=20,cells=20;
+let snake,dir,next,food,score,timer,playing=false;
+function placeFood(){do{food={x:Math.floor(Math.random()*cells),y:Math.floor(Math.random()*cells)}}while(snake.some(p=>p.x===food.x&&p.y===food.y));}
+function reset(){snake=[{x:8,y:10},{x:7,y:10},{x:6,y:10}];dir={x:1,y:0};next=dir;score=0;scoreEl.textContent='Score: 0';placeFood();playing=true;btn.textContent='Restart';clearInterval(timer);timer=setInterval(tick,115);draw();}
+function setDir(d){if(d.x!==-dir.x||d.y!==-dir.y)next=d;}
+function tick(){if(!playing)return;dir=next;const head={x:snake[0].x+dir.x,y:snake[0].y+dir.y};if(head.x<0||head.y<0||head.x>=cells||head.y>=cells||snake.some(p=>p.x===head.x&&p.y===head.y)){playing=false;clearInterval(timer);btn.textContent='Play again';draw();return;}snake.unshift(head);if(head.x===food.x&&head.y===food.y){score++;scoreEl.textContent='Score: '+score;placeFood();}else snake.pop();draw();}
+function draw(){ctx.fillStyle='#0c1728';ctx.fillRect(0,0,400,400);ctx.strokeStyle='#172b43';for(let i=0;i<=400;i+=20){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i,400);ctx.stroke();ctx.beginPath();ctx.moveTo(0,i);ctx.lineTo(400,i);ctx.stroke();}
+ctx.fillStyle='#ff647c';ctx.beginPath();ctx.arc(food.x*20+10,food.y*20+10,8,0,Math.PI*2);ctx.fill();snake.forEach((p,i)=>{ctx.fillStyle=i?'#16a085':'#7ef0c2';ctx.fillRect(p.x*20+2,p.y*20+2,16,16);});
+if(!playing){ctx.fillStyle='#061426cc';ctx.fillRect(30,145,340,105);ctx.textAlign='center';ctx.fillStyle='white';ctx.font='bold 25px system-ui';ctx.fillText(snake?'Game over!':'Snake',200,188);ctx.font='16px system-ui';ctx.fillText('Score: '+score+' — press Play again',200,220);}}
+document.addEventListener('keydown',e=>{const map={ArrowUp:{x:0,y:-1},w:{x:0,y:-1},ArrowDown:{x:0,y:1},s:{x:0,y:1},ArrowLeft:{x:-1,y:0},a:{x:-1,y:0},ArrowRight:{x:1,y:0},d:{x:1,y:0}};if(map[e.key]){e.preventDefault();setDir(map[e.key]);}});
+document.querySelectorAll('[data-dir]').forEach(b=>b.addEventListener('click',()=>{const m={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};setDir(m[b.dataset.dir]);}));
+btn.addEventListener('click',reset);draw();
+</script></body></html>
