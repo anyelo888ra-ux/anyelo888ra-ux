@@ -1,0 +1,37 @@
+name: Update language analytics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Calculate language statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+          GITHUB_ACTOR_TOKEN: ${{ github.token }}
+          GITHUB_USERNAME: anyelo888ra-ux
+        run: node scripts/update-language-stats.mjs
+      - name: Commit updated README
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Language statistics are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update repository language analytics"
+          git push
