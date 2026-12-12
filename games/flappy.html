@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b35">
+<title>Flappy Bird — Profile Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at top,#1b3860,#090d19 65%);color:#eef6ff;font:16px system-ui,sans-serif;padding:20px}.wrap{width:min(94vw,460px);text-align:center}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.top a{color:#80ddff;text-decoration:none}h1{margin:4px 0 12px}canvas{display:block;width:100%;height:auto;border:2px solid #5abce8;border-radius:18px;background:#9de4ff;box-shadow:0 18px 55px #0008;touch-action:manipulation}.hint{color:#b8c9df;font-size:14px}.btn{border:0;border-radius:999px;padding:11px 20px;background:#12a6d8;color:#03111c;font-weight:800;cursor:pointer}
+</style>
+</head>
+<body><main class="wrap">
+<div class="top"><a href="../README.md">← Profile</a><span id="score">Score: 0</span></div>
+<h1>🐤 Flappy Bird</h1>
+<canvas id="game" width="420" height="600" aria-label="Flappy Bird game"></canvas>
+<p class="hint">Tap / click or press Space to fly. Avoid the pipes!</p>
+<button class="btn" id="start">Start game</button>
+</main>
+<script>
+const c=document.querySelector('#game'),ctx=c.getContext('2d'),scoreEl=document.querySelector('#score'),startBtn=document.querySelector('#start');
+let bird,pipes,score,frame,state='ready',raf;
+function reset(){bird={x:92,y:270,v:0};pipes=[];score=0;frame=0;state='playing';scoreEl.textContent='Score: 0';startBtn.textContent='Restart';}
+function flap(){if(state!=='playing'){reset();}bird.v=-7.2;}
+function end(){state='over';startBtn.textContent='Play again';}
+function draw(){
+ ctx.clearRect(0,0,420,600);
+ const sky=ctx.createLinearGradient(0,0,0,600);sky.addColorStop(0,'#75d7ff');sky.addColorStop(1,'#d8f7ff');ctx.fillStyle=sky;ctx.fillRect(0,0,420,600);
+ ctx.fillStyle='#ffffffaa';for(let i=0;i<3;i++){let x=(i*170-(frame*.35)%520+520)%520-50;ctx.beginPath();ctx.arc(x,100+i*55,22,0,7);ctx.arc(x+25,92+i*55,29,0,7);ctx.arc(x+53,104+i*55,20,0,7);ctx.fill();}
+ ctx.fillStyle='#65bd55';ctx.fillRect(0,550,420,50);ctx.fillStyle='#3c8d43';ctx.fillRect(0,550,420,8);
+ if(state==='playing'){
+  frame++;bird.v+=.36;bird.y+=bird.v;
+  if(frame%95===1){let gapY=150+Math.random()*270;pipes.push({x:440,gap:gapY,passed:false});}
+  for(const p of pipes){p.x-=2.6;const top=p.gap-82,bottom=p.gap+82;ctx.fillStyle='#218c4b';ctx.fillRect(p.x,0,58,top);ctx.fillRect(p.x,bottom,58,550-bottom);ctx.fillStyle='#36b965';ctx.fillRect(p.x-5,top-18,68,18);ctx.fillRect(p.x-5,bottom,68,18);
+   if(!p.passed&&p.x+58<bird.x){p.passed=true;score++;scoreEl.textContent='Score: '+score;}
+   if(bird.x+14>p.x&&bird.x-14<p.x+58&&(bird.y-12<top||bird.y+12>bottom))end();
+  }
+  pipes=pipes.filter(p=>p.x>-70);
+  if(bird.y>538||bird.y<0)end();
+ }
+ ctx.save();ctx.translate(bird?.x||92,bird?.y||270);ctx.rotate(Math.min(.6,Math.max(-.5,(bird?.v||0)*.06)));ctx.fillStyle='#ffdb42';ctx.beginPath();ctx.ellipse(0,0,17,13,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(7,-5,5,0,7);ctx.fill();ctx.fillStyle='#182334';ctx.beginPath();ctx.arc(9,-5,2,0,7);ctx.fill();ctx.fillStyle='#ff8a32';ctx.beginPath();ctx.moveTo(14,1);ctx.lineTo(27,5);ctx.lineTo(14,8);ctx.fill();ctx.restore();
+ if(state!=='playing'){ctx.fillStyle='#061426cc';ctx.fillRect(35,230,350,115);ctx.textAlign='center';ctx.fillStyle='white';ctx.font='bold 26px system-ui';ctx.fillText(state==='ready'?'Ready?':'Game over!',210,275);ctx.font='16px system-ui';ctx.fillText(state==='ready'?'Press Start or tap to begin':'Score: '+score+' — press Play again',210,310);}
+ raf=requestAnimationFrame(draw);
+}
+function start(){cancelAnimationFrame(raf);reset();draw();}
+c.addEventListener('pointerdown',()=>{if(state!=='playing')start();flap();});document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();if(state!=='playing')start();flap();}});
+startBtn.addEventListener('click',start);draw();
+</script></body></html>
