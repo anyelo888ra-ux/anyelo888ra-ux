@@ -20,8 +20,7 @@ jobs:
           node-version: "20"
       - name: Calculate language statistics
         env:
-          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
-          GITHUB_ACTOR_TOKEN: ${{ github.token }}
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
           GITHUB_USERNAME: anyelo888ra-ux
         run: node scripts/update-language-stats.mjs
       - name: Commit updated README
