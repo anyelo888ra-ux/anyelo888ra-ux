@@ -66,15 +66,15 @@ Tiny browser games made with HTML, CSS and JavaScript. No installation required.
 
 <div align="center">
 
-<a href="games/flappy.html"><img src="https://img.shields.io/badge/▶%20Play-Flappy%20Bird-16A34A?style=for-the-badge" alt="Play Flappy Bird"></a>
-<a href="games/snake.html"><img src="https://img.shields.io/badge/▶%20Play-Snake-0891B2?style=for-the-badge" alt="Play Snake"></a>
+<a href="https://anyelo888ra-ux.github.io/anyelo888ra-ux/games/flappy.html"><img src="https://img.shields.io/badge/▶%20Play-Flappy%20Bird-16A34A?style=for-the-badge" alt="Play Flappy Bird"></a>
+<a href="https://anyelo888ra-ux.github.io/anyelo888ra-ux/games/snake.html"><img src="https://img.shields.io/badge/▶%20Play-Snake-0891B2?style=for-the-badge" alt="Play Snake"></a>
 
 </div>
 
 | Game | Description | Status |
 |---|---|---|
-| [Flappy Bird](games/flappy.html) | Tap or press Space to fly through the gaps. | <img src="https://img.shields.io/badge/Playable-2EA043?style=flat" alt="Playable"> |
-| [Snake](games/snake.html) | Collect food, grow longer and beat your score. | <img src="https://img.shields.io/badge/Playable-2EA043?style=flat" alt="Playable"> |
+| [Flappy Bird](https://anyelo888ra-ux.github.io/anyelo888ra-ux/games/flappy.html) | Tap or press Space to fly through the gaps. | <img src="https://img.shields.io/badge/Playable-2EA043?style=flat" alt="Playable"> |
+| [Snake](https://anyelo888ra-ux.github.io/anyelo888ra-ux/games/snake.html) | Collect food, grow longer and beat your score. | <img src="https://img.shields.io/badge/Playable-2EA043?style=flat" alt="Playable"> |
 
 ## 🧰 Technologies & tools
 
