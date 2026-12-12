@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://github.com/anyelo888ra-ux?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
-  <a href="https://nexus.ai-nex.duckdns.org/"><img src="https://img.shields.io/badge/NEXUS.AI-Visit-101B35?style=for-the-badge&logo=火狐浏览器&logoColor=00D4FF" alt="NEXUS.AI"></a>
+  <a href="https://nexus.ai-nex.duckdns.org/"><img src="https://img.shields.io/badge/NEXUS.AI-Visit-101B35?style=for-the-badge&logo=firefox&logoColor=00D4FF" alt="NEXUS.AI"></a>
   <img src="https://komarev.com/ghpvc/?username=anyelo888ra-ux&style=for-the-badge&color=087EA4" alt="Profile views">
 </p>
 
