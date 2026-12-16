@@ -11,8 +11,6 @@ Language analytics are refreshed automatically by .github/workflows/language-sta
 <a href="https://github.com/anyelo888ra-ux"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+NEXUS.AI+and+creative+tools;Experimenting+with+web+apps+and+games;Turning+ideas+into+working+projects;Welcome+to+my+GitHub!" alt="Typing animation"></a>
 
 <p>
-  <a href="https://github.com/anyelo888ra-ux?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
   </a>
   <a href="https://nexus.ai-nex.duckdns.org/">
     <img src="https://img.shields.io/badge/NEXUS.AI-Visit-101B35?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="NEXUS.AI">
