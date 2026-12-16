@@ -112,16 +112,8 @@ Tiny browser games made with HTML, CSS and JavaScript. No installation required!
 ## 🐍 Contribution animation
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation">
 </p>
-
----
-
-## 🌟 More than just code
-
-I enjoy exploring new technologies, testing creative ideas and building projects that can grow over time.
-
-Every repository is another experiment, another challenge or another step in learning something new.
 
 <div align="center">
 
