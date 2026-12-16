@@ -34,17 +34,17 @@ Hey! I'm a creator who enjoys turning ambitious ideas into working experiments. 
 
 <div align="center">
 
-<a href="https://github.com/anyelo888ra-ux/nexus.ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anyelo888ra-ux&repo=nexus.ai&theme=tokyonight&hide_border=true" width="48%" alt="NEXUS.AI repository card"></a>
 <a href="https://github.com/anyelo888ra-ux/OS-Creator-Studio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anyelo888ra-ux&repo=OS-Creator-Studio&theme=tokyonight&hide_border=true" width="48%" alt="OS Creator Studio repository card"></a>
 <a href="https://github.com/anyelo888ra-ux/PadLauncher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anyelo888ra-ux&repo=PadLauncher&theme=tokyonight&hide_border=true" width="48%" alt="PadLauncher repository card"></a>
 <a href="https://github.com/anyelo888ra-ux/DriveGPT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anyelo888ra-ux&repo=DriveGPT&theme=tokyonight&hide_border=true" width="48%" alt="DriveGPT repository card"></a>
 
 </div>
 
-### 🧠 [NEXUS.AI](https://github.com/anyelo888ra-ux/nexus.ai)
-An independent AI platform project focused on creating a useful space for conversations, experiments and connected tools.
+### 🧠 NEXUS.AI
+An independent AI platform project focused on conversations, experiments and connected tools. **Its source-code repository is private and is not published on this profile.**
 
 - Website: [nexus.ai-nex.duckdns.org](https://nexus.ai-nex.duckdns.org/)
+- Source code: private.
 - Focus: AI chat, accounts, memory, integrations and creative utilities.
 - Goal: keep experimenting with accessible AI-powered software.
 
@@ -137,15 +137,9 @@ A browser-based driving and autonomy simulation concept for exploring virtual en
 
 ## 📊 GitHub analytics
 
-<div align="center">
+The public GitHub Readme Stats image service can become unavailable or hit shared API limits. To avoid showing broken cards, this profile currently uses the contribution activity graph and contribution snake below instead of relying on those live stats cards.
 
-<img src="https://github-readme-stats.vercel.app/api?username=anyelo888ra-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="100%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anyelo888ra-ux&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Most used languages">
-<img src="https://streak-stats.demolab.com?user=anyelo888ra-ux&theme=tokyonight&hide_border=true" width="100%" alt="GitHub contribution streak">
-
-</div>
-
-<sub>Statistics are provided by third-party services and may be delayed, incomplete, or unavailable.</sub>
+<sub>External visualizations may occasionally be delayed or unavailable.</sub>
 
 ### 🧬 Language analytics
 
