@@ -8,9 +8,6 @@ Language analytics are refreshed automatically by .github/workflows/language-sta
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,45:123B66,100:00D4FF&height=190&section=header&text=ANYELO888RA-UX&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Builder%20%7C%20AI%20Explorer&descAlignY=58&descSize=16" width="100%" alt="Animated profile header">
 
-<a href="https://github.com/anyelo888ra-ux">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=680&lines=Building+NEXUS.AI+and+creative+tools;Experimenting+with+web+apps+and+games;Turning+ideas+into+working+projects;Always+learning%2C+building+and+improving;Welcome+to+my+GitHub!" alt="Typing animation">
-</a>
 <a href="https://github.com/anyelo888ra-ux"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+NEXUS.AI+and+creative+tools;Experimenting+with+web+apps+and+games;Turning+ideas+into+working+projects;Welcome+to+my+GitHub!" alt="Typing animation"></a>
 
 <p>
