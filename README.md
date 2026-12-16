@@ -8,9 +8,18 @@ Language analytics are refreshed automatically by .github/workflows/language-sta
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,45:123B66,100:00D4FF&height=190&section=header&text=ANYELO888RA-UX&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Builder%20%7C%20AI%20Explorer&descAlignY=58&descSize=16" width="100%" alt="Animated profile header">
 
+<a href="https://github.com/anyelo888ra-ux">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=680&lines=Building+NEXUS.AI+and+creative+tools;Experimenting+with+web+apps+and+games;Turning+ideas+into+working+projects;Always+learning%2C+building+and+improving;Welcome+to+my+GitHub!" alt="Typing animation">
+</a>
 <a href="https://github.com/anyelo888ra-ux"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+NEXUS.AI+and+creative+tools;Experimenting+with+web+apps+and+games;Turning+ideas+into+working+projects;Welcome+to+my+GitHub!" alt="Typing animation"></a>
 
 <p>
+  <a href="https://github.com/anyelo888ra-ux?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+  </a>
+  <a href="https://nexus.ai-nex.duckdns.org/">
+    <img src="https://img.shields.io/badge/NEXUS.AI-Visit-101B35?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="NEXUS.AI">
+  </a>
   <a href="https://github.com/anyelo888ra-ux?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="https://nexus.ai-nex.duckdns.org/"><img src="https://img.shields.io/badge/NEXUS.AI-Visit-101B35?style=for-the-badge&logo=火狐浏览器&logoColor=00D4FF" alt="NEXUS.AI"></a>
   <img src="https://komarev.com/ghpvc/?username=anyelo888ra-ux&style=for-the-badge&color=087EA4" alt="Profile views">
@@ -48,9 +57,7 @@ A selection of projects and experiments I'm building or exploring.
 | [ExtenHub](https://github.com/anyelo888ra-ux/ExtenHub) | Browser-extension ecosystem experiment. |
 
 <p align="center">
-  <a href="https://github.com/anyelo888ra-ux?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20my%20repositories-View%20projects-0969DA?style=for-the-badge&logo=github" alt="Explore repositories">
-  </a>
+  <a href="https://github.com/anyelo888ra-ux?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20my%20repositories-110%2B%20projects-0969DA?style=for-the-badge&logo=github" alt="Explore all repositories"></a>
 </p>
 
 ## 🧠 NEXUS.AI × ChatGPT GitHub Sync
@@ -98,11 +105,8 @@ Tiny browser games made with HTML, CSS and JavaScript. No installation required!
 ## 📈 GitHub activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anyelo888ra-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
-
-<img height="165" src="https://streak-stats.demolab.com?user=anyelo888ra-ux&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anyelo888ra-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
+  <img height="165" src="https://streak-stats.demolab.com?user=anyelo888ra-ux&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </div>
 
 <p align="center">
