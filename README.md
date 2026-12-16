@@ -1,11 +1,9 @@
 <!-- Profile README · @anyelo888ra-ux -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,25:102A43,60:075985,100:00D4AA&height=220&section=header&text=ANYELO888RA-UX&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20EXPERIMENT&descAlignY=57&descSize=17" width="100%" alt="Animated ANYELO888RA-UX banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,25:102A43,60:075985,100:00D4AA&height=220&section=header&text=ANYELO888RA-UX&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20EXPERIMENT&descAlignY=57&descSize=16" width="100%" alt="Animated ANYELO888RA-UX banner">
 
-<a href="https://github.com/anyelo888ra-ux">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=850&color=35D9CE&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=105&lines=Welcome+to+my+GitHub+universe!;Building+NEXUS.AI+and+experimental+web+projects;Creating+3D+worlds%2C+tools%2C+launchers+and+games;One+idea+at+a+time..." width="100%" alt="Animated typing introduction">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2600&pause=850&color=35D9CE&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=100&lines=Welcome+to+my+GitHub+universe!;Building+NEXUS.AI+and+experimental+web+projects;Creating+3D+worlds%2C+tools%2C+launchers+and+games;One+idea+at+a+time..." width="100%" alt="Animated typing introduction">
 
 <p>
   <a href="https://github.com/anyelo888ra-ux?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
@@ -22,13 +20,13 @@
 
 ## 👋 About me
 
-I'm a creator who enjoys turning ambitious ideas into working experiments. I explore web development, AI tools, interactive worlds, launchers, simulations and games. I learn by building, testing, fixing and improving.
+Hey! I'm a creator who enjoys turning ambitious ideas into working experiments. I explore software development, AI tools, interactive worlds, launchers, simulations and games. I learn by building, testing, fixing and improving.
 
 - 🤖 Exploring AI assistants, integrations, memory and automation.
 - 🌐 Building web applications and browser-based experiences.
-- 🧊 Experimenting with 3D scenes, interfaces and game-like environments.
+- 🧊 Experimenting with real-time 3D scenes and game-like environments.
 - 🛠️ Learning through practical projects and open-source collaboration.
-- 🚀 Interested in making useful ideas accessible, including on modest hardware.
+- 💻 Interested in making useful ideas accessible, including on modest hardware.
 
 > **Build it. Test it. Improve it.** Every project starts with curiosity.
 
@@ -43,13 +41,30 @@ I'm a creator who enjoys turning ambitious ideas into working experiments. I exp
 
 </div>
 
-| Project | What it explores |
+### 🧠 [NEXUS.AI](https://github.com/anyelo888ra-ux/nexus.ai)
+An independent AI platform project focused on creating a useful space for conversations, experiments and connected tools.
+
+- Website: [nexus.ai-nex.duckdns.org](https://nexus.ai-nex.duckdns.org/)
+- Focus: AI chat, accounts, memory, integrations and creative utilities.
+- Goal: keep experimenting with accessible AI-powered software.
+
+### 🏡 [OS Creator Studio](https://github.com/anyelo888ra-ux/OS-Creator-Studio)
+A browser-based studio for designing and exploring custom operating-system concepts. Its direction is an immersive 3D headquarters: a house, office, characters, computers and interactive spaces.
+
+- Focus: 3D environment, studio setup, projects and customization.
+- Important: it is a browser-based experience and simulation, not a real operating-system emulator.
+
+### 📱 [PadLauncher](https://github.com/anyelo888ra-ux/PadLauncher)
+An Android launcher experiment inspired by tablet interfaces, with a desktop-like home screen and customizable launcher features.
+
+### 🚗 [DriveGPT](https://github.com/anyelo888ra-ux/DriveGPT)
+A browser-based driving and autonomy simulation concept for exploring virtual environments and interface ideas. It does not control real vehicles.
+
+### More experiments
+
+| Project | Description |
 |---|---|
-| 🧠 [NEXUS.AI](https://github.com/anyelo888ra-ux/nexus.ai) · [Website](https://nexus.ai-nex.duckdns.org/) | An independent AI platform and ecosystem of creative tools. |
-| 🏡 [OS Creator Studio](https://github.com/anyelo888ra-ux/OS-Creator-Studio) | A browser-based OS experience studio with an immersive 3D headquarters concept. |
-| 📱 [PadLauncher](https://github.com/anyelo888ra-ux/PadLauncher) | An Android launcher experiment with a tablet-inspired interface. |
-| 🚗 [DriveGPT](https://github.com/anyelo888ra-ux/DriveGPT) | A browser-based autonomous-driving simulation concept. |
-| 🤖 [AndroidOS-Web](https://github.com/anyelo888ra-ux/AndroidOS-Web) | An Android-inspired operating-system experience in the browser. |
+| 🤖 [AndroidOS-Web](https://github.com/anyelo888ra-ux/AndroidOS-Web) | An Android-inspired operating-system experience running in a browser. |
 | 🧩 [NEXUS-AI-Companion](https://github.com/anyelo888ra-ux/NEXUS-AI-Companion) | Companion experiments for the NEXUS ecosystem. |
 | 🕹️ [NEXUS-Game-Engine](https://github.com/anyelo888ra-ux/NEXUS-Game-Engine) | Game-engine and interactive-development experiments. |
 | 🎨 [Editor-64](https://github.com/anyelo888ra-ux/Editor-64) | A browser-based Super Mario 64 level-editor experiment. |
@@ -62,15 +77,16 @@ I'm a creator who enjoys turning ambitious ideas into working experiments. I exp
   <a href="https://github.com/anyelo888ra-ux?tab=repositories"><img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-0D9488?style=for-the-badge&logo=github" alt="View all repositories"></a>
 </p>
 
-## 🧪 What I'm building
+## 🧭 Current areas of exploration
 
 <details>
 <summary><b>🤖 AI platforms and integrations</b></summary>
 <br>
 
-- NEXUS.AI and its connected tools.
-- AI assistants, memory, plugins and automation workflows.
-- Experiments connecting GitHub projects with AI-assisted development.
+- Building and improving NEXUS.AI.
+- Exploring assistants, memory, plugins and automation.
+- Connecting GitHub projects with AI-assisted development.
+- Learning about APIs, authentication and backend services.
 
 </details>
 
@@ -78,9 +94,10 @@ I'm a creator who enjoys turning ambitious ideas into working experiments. I exp
 <summary><b>🖥️ Operating-system experiences</b></summary>
 <br>
 
-- OS Creator Studio: custom OS concepts presented through an interactive 3D world.
-- AndroidOS-Web: an Android-inspired browser experience.
-- PadLauncher: a tablet-oriented Android launcher.
+- Creating custom OS concepts in OS Creator Studio.
+- Exploring Android-inspired browser interfaces.
+- Developing tablet-oriented launcher experiences.
+- Designing desktop environments and interactive settings.
 
 </details>
 
@@ -88,9 +105,19 @@ I'm a creator who enjoys turning ambitious ideas into working experiments. I exp
 <summary><b>🎮 Games, simulations and 3D</b></summary>
 <br>
 
-- Browser games and interactive prototypes.
-- 3D environments and game-like interfaces.
-- DriveGPT and other simulation experiments.
+- Prototyping browser games and interactive systems.
+- Experimenting with 3D environments and virtual spaces.
+- Exploring simulation interfaces and game mechanics.
+
+</details>
+
+<details>
+<summary><b>🧰 Tools and creative utilities</b></summary>
+<br>
+
+- Editors, generators and productivity tools.
+- Lightweight experiences for different devices.
+- Documentation, testing and open-source workflows.
 
 </details>
 
@@ -106,18 +133,19 @@ I'm a creator who enjoys turning ambitious ideas into working experiments. I exp
 
 </div>
 
-*Tools vary between repositories; this list represents technologies explored across the projects, not a claim that every project uses all of them.*
+*Tools vary between repositories; this list represents technologies explored across projects, not a claim that every project uses all of them.*
 
 ## 📊 GitHub analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=anyelo888ra-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anyelo888ra-ux&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Most used languages">
-
-<img src="https://streak-stats.demolab.com?user=anyelo888ra-ux&theme=tokyonight&hide_border=true" width="80%" alt="GitHub contribution streak">
+<img src="https://github-readme-stats.vercel.app/api?username=anyelo888ra-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="100%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anyelo888ra-ux&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Most used languages">
+<img src="https://streak-stats.demolab.com?user=anyelo888ra-ux&theme=tokyonight&hide_border=true" width="100%" alt="GitHub contribution streak">
 
 </div>
+
+<sub>Statistics are provided by third-party services and may be delayed, incomplete, or unavailable.</sub>
 
 ### 🧬 Language analytics
 
@@ -159,7 +187,7 @@ Small browser games made with HTML, CSS and JavaScript. No installation required
 
 ## 🤝 Collaboration
 
-I'm experimenting with AI-assisted development and GitHub-connected workflows.
+I enjoy experimenting with AI-assisted development and GitHub-connected workflows. Collaboration works best when changes are understandable, tested and documented.
 
 - 🌐 [Open NEXUS.AI](https://nexus.ai-nex.duckdns.org/)
 - 📦 [NEXUS.AI source code](https://github.com/anyelo888ra-ux/nexus.ai)
@@ -169,7 +197,7 @@ I'm experimenting with AI-assisted development and GitHub-connected workflows.
 ## 💬 Thanks for visiting!
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=00D4AA&center=true&vCenter=true&width=900&height=55&lines=Thanks+for+visiting+my+profile!;Keep+creating.+Keep+experimenting.;See+you+in+the+next+project+%F0%9F%9A%80" width="100%" alt="Animated thank-you message">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=00D4AA&center=true&vCenter=true&width=680&height=55&lines=Thanks+for+visiting+my+profile!;Keep+creating.+Keep+experimenting.;See+you+in+the+next+project+%F0%9F%9A%80" width="100%" alt="Animated thank-you message">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4AA,50:075985,100:080B18&height=135&section=footer&animation=fadeIn" width="100%" alt="Animated footer">
 
