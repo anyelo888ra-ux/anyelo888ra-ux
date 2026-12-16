@@ -18,6 +18,8 @@ Language analytics are refreshed automatically by .github/workflows/language-sta
     <img src="https://img.shields.io/badge/NEXUS.AI-Visit-101B35?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="NEXUS.AI">
   </a>
     <a href="https://github.com/anyelo888ra-ux?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+      <img src="https://komarev.com/ghpvc/?username=anyelo888ra-ux&style=for-the-badge&color=087EA4" alt="Profile views">
+</p>
 
 </div>
 
